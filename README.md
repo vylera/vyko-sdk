@@ -6,13 +6,6 @@ Vyko SDK modules and their public client APIs.
 
 Vyko.SDK provides modular services consumed by Vyko projects. Each module contains its public API, domain contracts, and implementation, while `Vyko.Api` optionally aggregates the available modules.
 
-## Consumers
-
-- Vyko.FIM
-- Vyko.API
-- Vyko.CLI
-- Future Vyko components
-
 ## Public API
 
 The Integrity module can be used independently through Microsoft.Extensions.DependencyInjection:
